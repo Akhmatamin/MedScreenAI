@@ -1,0 +1,15 @@
+{
+  "embed_model": "text-embedding-bge-m3",
+  "n_chunks": 1001,
+  "docs": [
+    "9789240014886-eng.pdf",
+    "A1C Test for Diabetes and Prediabetes _ Diabetes _ CDC.pdf",
+    "Healthy diet.pdf",
+    "ICOGuidelinesforDiabeticEyeCare.pdf",
+    "WHO-UCN-NCD-20.1-eng.pdf",
+    "cdc_4402_DS1.pdf",
+    "world-vision-report-accessible.pdf"
+  ],
+  "chunk_chars": 900,
+  "overlap": 150
+}

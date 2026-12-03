@@ -1,0 +1,31 @@
+{
+  "classes": [
+    "normal",
+    "referable",
+    "bad_quality",
+    "not_fundus"
+  ],
+  "arch": "efficientnet_b0",
+  "img_size": 224,
+  "cache_size": 256,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "t_referable": 0.465,
+  "confidence_threshold": 0.65,
+  "seed": 42,
+  "test_metrics": {
+    "ROC-AUC (referable)": 0.9735,
+    "Recall": 0.9064,
+    "Specificity": 0.942
+  },
+  "test_balanced_accuracy": 0.9616,
+  "datasets": "DDR (CC BY 4.0); Chest X-Ray Pneumonia (CC BY 4.0); Imagenette (educational use); synthetic"
+}

@@ -1,0 +1,49 @@
+[project]
+name = "medscreen"
+version = "1.0.0"
+description = "Informational screening for diabetes and diabetic retinopathy"
+requires-python = ">=3.12"
+dependencies = [
+    # backend
+    "fastapi>=0.115",
+    "uvicorn>=0.34",
+    "python-multipart>=0.0.20",
+    "pydantic-settings>=2.7",
+    # ML and DL
+    "joblib>=1.6.0",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "scikit-learn==1.6.1",  # same version as in Colab, where the model was trained
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+    # RAG
+    "openai>=3.62.2",
+    "pypdf>=7.2.0",
+    # frontend
+    "httpx>=0.28",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+medscreen-build-index = "medscreen.cli.build_index:main"
+medscreen-eval-rag = "medscreen.cli.evaluate_rag:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.9"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/medscreen"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["models: needs the trained models (loads LightGBM and starts the PyTorch worker)"]
+
+[tool.ruff]
+line-length = 120

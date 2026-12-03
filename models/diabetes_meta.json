@@ -1,0 +1,53 @@
+{
+  "features": [
+    "HighBP",
+    "HighChol",
+    "BMI",
+    "Smoker",
+    "Stroke",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "Fruits",
+    "Veggies",
+    "HvyAlcoholConsump",
+    "GenHlth",
+    "MentHlth",
+    "PhysHlth",
+    "DiffWalk",
+    "Sex",
+    "Age"
+  ],
+  "thresholds": {
+    "low_below": 0.1308,
+    "high_from": 0.419
+  },
+  "seed": 42,
+  "base_rate": 0.1393,
+  "dataset": "CDC Diabetes Health Indicators (BRFSS 2015), 253,680 rows, target Diabetes_binary",
+  "test_metrics": {
+    "ROC-AUC": 0.8254,
+    "PR-AUC": 0.4204,
+    "Recall": 0.8048,
+    "Precision": 0.299,
+    "F1": 0.436
+  },
+  "best_iteration": 261,
+  "monotone_constraints": {
+    "HighBP": 1,
+    "HighChol": 1,
+    "BMI": 1,
+    "Smoker": 1,
+    "Stroke": 1,
+    "HeartDiseaseorAttack": 1,
+    "PhysActivity": -1,
+    "Fruits": -1,
+    "Veggies": -1,
+    "HvyAlcoholConsump": 1,
+    "GenHlth": 1,
+    "MentHlth": 0,
+    "PhysHlth": 0,
+    "DiffWalk": 1,
+    "Sex": 0,
+    "Age": 0
+  }
+}

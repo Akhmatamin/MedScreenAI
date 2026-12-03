@@ -1,0 +1,37 @@
+{
+  "9789240014886-eng.pdf": {
+    "title": "WHO Guidelines on Physical Activity and Sedentary Behaviour: At a Glance (2020)",
+    "org": "World Health Organization", "year": 2020,
+    "url": "https://www.who.int/publications/i/item/9789240014886", "license": "CC BY-NC-SA 3.0 IGO"
+  },
+  "A1C Test for Diabetes and Prediabetes _ Diabetes _ CDC.pdf": {
+    "title": "CDC: A1C Test for Diabetes and Prediabetes (2024)",
+    "org": "U.S. Centers for Disease Control and Prevention", "year": 2024,
+    "url": "https://www.cdc.gov/diabetes/diabetes-testing/prediabetes-a1c-test.html", "license": "U.S. government public domain"
+  },
+  "cdc_4402_DS1.pdf": {
+    "title": "Cheng et al. Association of A1C and Fasting Plasma Glucose Levels With Diabetic Retinopathy Prevalence (Diabetes Care, 2009)",
+    "org": "CDC / Diabetes Care", "year": 2009,
+    "url": "https://stacks.cdc.gov/view/cdc/4402", "license": "CDC Stacks (public access) — to be verified"
+  },
+  "Healthy diet.pdf": {
+    "title": "WHO: Healthy diet — fact sheet (2026)",
+    "org": "World Health Organization", "year": 2026,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet", "license": "WHO website terms — educational use"
+  },
+  "ICOGuidelinesforDiabeticEyeCare.pdf": {
+    "title": "ICO Guidelines for Diabetic Eye Care (2017)",
+    "org": "International Council of Ophthalmology", "year": 2017,
+    "url": "https://icoph.org/eye-care-delivery/diabetic-eye-care/", "license": "© ICO; non-commercial use encouraged with credit"
+  },
+  "WHO-UCN-NCD-20.1-eng.pdf": {
+    "title": "WHO HEARTS-D: Diagnosis and Management of Type 2 Diabetes (2020)",
+    "org": "World Health Organization", "year": 2020,
+    "url": "https://www.who.int/publications/i/item/who-ucn-ncd-20.1", "license": "CC BY-NC-SA 3.0 IGO"
+  },
+  "world-vision-report-accessible.pdf": {
+    "title": "WHO World Report on Vision (2019)",
+    "org": "World Health Organization", "year": 2019,
+    "url": "https://www.who.int/publications/i/item/9789241516570", "license": "CC BY-NC-SA 3.0 IGO"
+  }
+}
